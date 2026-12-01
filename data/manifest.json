@@ -45,12 +45,12 @@
     "zip_sha256": "25d6c7b5aa4fd819dc4618b1e5ae2be35d6e9d4e75ccb0dda96027151f79e426"
   },
   "36100434": {
-    "csv_bytes": 56878755,
-    "downloaded_at": "2026-10-30T19:10:48+00:00",
-    "etag": "\"67e47f-65f0df7b53d62\"",
-    "last_modified": "Fri, 30 Oct 2026 12:30:55 GMT",
+    "csv_bytes": 57038932,
+    "downloaded_at": "2026-12-01T04:37:24+00:00",
+    "etag": "\"68310c-6617e6c7eed8e\"",
+    "last_modified": "Mon, 30 Nov 2026 13:31:14 GMT",
     "url": "https://www150.statcan.gc.ca/n1/tbl/csv/36100434-eng.zip",
-    "zip_bytes": 6808703,
-    "zip_sha256": "71074454af037896db6a70f706d8fa9efc7785095d91d7425959d8ed0a2a0fba"
+    "zip_bytes": 6828300,
+    "zip_sha256": "15b13c4c677ca5bed5529f4bf27e9f7f4ad89130726f414cdc215b3ce045606c"
   }
 }
